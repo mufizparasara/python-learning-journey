@@ -74,7 +74,7 @@ I am continuously learning and improving my programming skills through practical
 
 ## 🔗 Connect With Me
 
-- GitHub: [Mufiz-Parasara](https://github.com/Mufiz-Parmar)
+- GitHub: [Mufiz-Parasara](https://github.com/mufizparasara)
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/mufiz-parasarar/)
 
 ---
