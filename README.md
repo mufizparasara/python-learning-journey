@@ -1,82 +1,55 @@
-# 🐍 Python Learning Journey
+﻿# Python Learning Journey
 
-Welcome to my Python Learning Journey!
+A collection of notes and runnable examples from my Python studies. The lessons are organized by topic, from introductory concepts through tuples. My longer-term goal is to build a foundation for data science and machine learning.
 
-This repository documents my progress in learning Python programming, from fundamental concepts to advanced topics. It contains organized notes, practical code examples, exercises, and implementations of Python concepts.
+## Topics covered
 
-My goal is to build a strong programming foundation for Data Science and Machine Learning.
-
-## 🎯 Learning Objectives
-
-- Understand Python programming fundamentals.
-- Develop problem-solving and logical thinking skills.
-- Write clean, readable, and maintainable code.
-- Practice Python concepts through hands-on coding.
-- Build a foundation for Data Science and Machine Learning.
-
-## 📚 Topics Covered
-
-| No. | Topic | Status |
+| # | Topic | Status |
 |---|---|---|
-| 01 | Introduction to Python | ⏳ |
-| 02 | Variables | ✅ |
-| 03 | Data Types and Type Casting | ✅ |
-| 04 | Operators and User Input | ✅ |
-| 05 | Strings and String Methods | 🔄 |
-| 06 | Lists | ⬜ |
-| 07 | Tuples | ⬜ |
-| 08 | Sets | ⬜ |
-| 09 | Dictionaries | ⬜ |
-| 10 | Conditional Statements | ⬜ |
-| 11 | Loops | ⬜ |
-| 12 | Functions | ⬜ |
-| 13 | File Handling | ⬜ |
-| 14 | Error Handling | ⬜ |
-| 15 | Object-Oriented Programming | ⬜ |
+| 01 | [Introduction to Python](01_Introduction_To_Python/) | ✅ Complete |
+| 02 | [Variables](02_Variables/) | ✅ Complete |
+| 03 | [Data Types and Type Casting](03_Data_Types_and_Type_Casting/) | ✅ Complete |
+| 04 | [Operators and User Input](04_Operators_and_User_Input/) | ✅ Complete |
+| 05 | [Strings and String Methods](05_Strings/) | ✅ Complete |
+| 06 | [Lists, Indexing, Slicing, and Methods](06_Lists/) | ✅ Complete |
+| 07 | [Tuples and Tuple Methods](07_Tuples/) | ✅ Complete |
+| 08 | Sets | ⏳ Planned |
+| 09 | Dictionaries | ⏳ Planned |
+| 10 | Conditional Statements | ⏳ Planned |
+| 11 | Loops | ⏳ Planned |
+| 12 | Functions | ⏳ Planned |
+| 13 | File Handling | ⏳ Planned |
+| 14 | Error Handling | ⏳ Planned |
+| 15 | Object-Oriented Programming | ⏳ Planned |
 
-## 🛠️ Technologies & Tools
-
-- Python
-- Visual Studio Code
-- Git
-- GitHub
-
-## 📂 Repository Structure
+## Repository structure
 
 ```text
-python-learning-journey/
-│
+.
+├── 01_Introduction_To_Python/
 ├── 02_Variables/
 ├── 03_Data_Types_and_Type_Casting/
 ├── 04_Operators_and_User_Input/
 ├── 05_Strings/
-│
+├── 06_Lists/
+├── 07_Tuples/
 ├── README.md
 └── .gitignore
 ```
 
-*The repository structure will expand as I learn additional topics.*
+Each topic folder contains Python files with explanations and examples. For example, the strings, lists, and tuples sections include separate lessons for their common methods; the lists section also covers indexing and slicing.
 
-## 📈 Learning Approach
+## Tools
 
-Each topic is organized into separate Python files containing:
+- Python
+- Visual Studio Code
+- Git and GitHub
 
-- Concept explanations
-- Practical examples
-- Code implementations
-- Exercises and practice problems
+## About
 
-## 🎓 About Me
+I am a B.Tech Information Technology student interested in Python, data science, and machine learning. This repository tracks my progress through practical examples.
 
-I am a B.Tech Information Technology student interested in Python Programming, Data Science, and Machine Learning.
-
-I am continuously learning and improving my programming skills through practical implementation.
-
-## 🔗 Connect With Me
+## Connect
 
 - GitHub: [Mufiz-Parasara](https://github.com/mufizparasara)
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/mufiz-parasarar/)
-
----
-
-⭐ This repository represents my continuous learning and improvement in Python programming.

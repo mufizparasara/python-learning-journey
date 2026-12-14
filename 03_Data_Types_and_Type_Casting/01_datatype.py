@@ -23,6 +23,24 @@ print("Data type of y:", type(y))   # Output: <class 'float'>
 z = "Hello, World!"
 print("Data type of z:", type(z))   # Output: <class 'str'>
 
+a = True
+print("Data type of a:", type(a))   # Output: <class 'bool'>
+
+b = None
+print("Data type of b:", type(b))   # Output: <class 'NoneType'>
+
+c =  [1, 2, 3, 4, 5]
+print("Data type of c:", type(c))   # Output:  <class 'list'>
+
+d =  {"name":"mufiz", "age":20}
+print("Data type of d:", type(d))   # Output: <class 'dict'>
+
+e = (1, 2, 3, 4, 5)
+print("Data type of e:", type(e))   # Output: <class 'tuple'>
+
+f = {1, 2, 3, 4, 5}
+print("Data type of f:", type(f))   # Output: <class 'set'>
+
 
 # 3. Mutable vs Immutable Data Types
 # -> Mutable data types can be changed after they are created, while immutable data types cannot be changed.

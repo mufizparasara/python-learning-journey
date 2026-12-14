@@ -20,6 +20,7 @@ greeting = "Hello, World!"
 print(greeting[0])  # Output: H
 print(greeting[-1])  # Output: !
 
+
 # 4. String Slicing
 # -> You can extract a substring from a string using slicing.
 # -> The syntax for slicing is: string[start:end],
