@@ -1,1 +1,16 @@
-my name is mufiz, and love coding with python!!!!
+PYTHON FILE HANDLING - PRACTICE FILE
+
+Hello! This is a simple text file for practising Python file handling.
+
+You can use this file to practise: 1. Opening a file with open() 2.
+Reading the full file with read() 3. Reading one line with readline() 4.
+Reading all lines with readlines() 5. Writing text to a file with
+write() 6. Appending new text with append mode 7. Using the with
+statement
+
+Student: Mufiz Subject: Python Programming
+
+Python is a useful programming language. File handling allows Python
+programs to read data from files and write data to files.
+
+This is the end of the sample file.

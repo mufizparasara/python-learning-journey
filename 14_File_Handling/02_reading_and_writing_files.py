@@ -4,16 +4,13 @@
 # -> Python uses text mode by default.
 
 
-# 2. Reading a Complete File using read()
-# -> read() returns the file content as one string.
+# 2. read() -> read() returns the file content as one string.
 with open("sample.txt", "r") as file:
     content = file.read()
     print(content)
 
 
-# 3. Reading One Line using readline()
-# -> readline() reads the next line from the file.
-# -> Each call moves the file position forward.
+# 3. readline() -> readline() reads the next line from the file. Each call moves the file position forward.
 with open("sample.txt", "r") as file:
     first_line = file.readline()
     second_line = file.readline()
@@ -22,14 +19,13 @@ with open("sample.txt", "r") as file:
     print(second_line, end="")
 
 
-# 4. Reading All Lines using readlines()
-# -> readlines() returns the lines as a list of strings.
+# 4. readlines() -> readlines() returns the lines as a list of strings.
 with open("sample.txt", "r") as file:
     lines = file.readlines()
     print(lines)
 
 
-# 5. Writing to a File using write()
+# 5. write()
 # -> write() writes a string to a file.
 # -> Mode "w" creates a file or replaces its existing content.
 # -> Use \n to move to a new line.
@@ -38,31 +34,19 @@ with open("notes.txt", "w") as file:
     file.write("Learning read and write operations.")
 
 
-# 6. Writing Multiple Lines using writelines()
-# -> writelines() writes items from an iterable.
-# -> It does not add newline characters automatically.
+# 6. writelines() -> writelines() writes items from an iterable.
 lines = ["Python\n", "Java\n", "C++\n"]
 
 with open("languages.txt", "w") as file:
     file.writelines(lines)
 
 
-# 7. Appending to a File
-# -> Append mode "a" adds content at the end of a file.
-# -> It keeps the existing content.
-# -> If the file does not exist, Python creates it.
-# -> Running this example adds a line to notes.txt.
+# 7. Appending to a File -> Append mode "a" adds content at the end of a file.
 with open("notes.txt", "a") as file:
     file.write("\nFile handling is useful.")
 
 
-# 8. Reading and Writing with a Single File
-# -> The + modes allow both reading and writing.
-# -> The exact behavior depends on the selected mode.
-# -> See File 3 for the complete mode comparison.
-
-
-# 9. Important Points
+# 8. Important Points
 # -> read(): reads the remaining file content as a string.
 # -> readline(): reads one line.
 # -> readlines(): returns all remaining lines in a list.

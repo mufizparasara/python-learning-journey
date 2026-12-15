@@ -60,6 +60,7 @@ with open("output.txt", "r+") as file:
 # -> FileNotFoundError occurs when a requested file is missing.
 # -> PermissionError occurs when access is not allowed.
 # -> FileExistsError occurs when exclusive creation finds an existing file.
+
 try:
     with open("missing.txt", "r") as file:
         print(file.read())
@@ -67,8 +68,7 @@ except FileNotFoundError:
     print("The file does not exist.")
 except PermissionError:
     print("You do not have permission to access this file.")
-       
-# Output (if missing.txt does not exist):
+# Output: (if missing.txt does not exist):
 # The file does not exist.
 
 
@@ -79,7 +79,7 @@ from pathlib import Path
 
 file_path = Path("sample.txt")
 print(file_path.exists())
-# Output depends on whether sample.txt exists.
+# Output: depends on whether sample.txt exists.
 
 
 # 10. Important Points
